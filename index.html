@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HM Services</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Loader -->
+
+<div id="loader">
+<h1>HM Services</h1>
+</div>
+
+<!-- Navbar -->
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+Hm Services
+
+</div>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#gallery">Gallery</a></li>
+
+<li><a href="#pricing">Pricing</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<div class="nav-right">
+
+<button id="darkMode">
+
+<i class="fas fa-moon"></i>
+
+</button>
+
+<a
+
+class="whatsapp"
+
+href="https://wa.me/923001234567"
+
+target="_blank">
+
+WhatsApp
+
+</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- Hero -->
+
+<section
+
+class="hero"
+
+id="home">
+
+<div class="hero-text">
+
+<h1>
+
+Best services 
+for your brand 
+
+</h1>
+
+<p>
+
+Professional Logos
+
+Posters
+
+AI Arts
+
+Photo Editing
+
+Social Media Designs
+
+</p>
+
+<div class="buttons">
+
+<a href="#gallery">
+
+<button>
+
+Explore Gallery
+
+</button>
+
+</a>
+
+<a
+
+href="https://wa.me/923001234567?text=Hi%20I%20want%20to%20order"
+
+target="_blank">
+
+<button class="green">
+
+Order Now
+
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img
+
+src="images/hero.png"
+
+alt="">
+
+</div>
+
+</section>
+
+<!-- Search -->
+
+<section class="search-area">
+
+<input
+
+id="search"
+
+type="text"
+
+placeholder="Search Arts...">
+
+</section>
+
+<!-- Categories -->
+
+<section class="category">
+
+<button class="active">All</button>
+
+<button>Logo</button>
+
+<button>Poster</button>
+
+<button>Thumbnail</button>
+
+<button>AI Art</button>
+
+<button>Photo Edit</button>
+
+</section>
+
+<!-- Gallery -->
+
+<section
+
+id="gallery"
+
+class="gallery">
+
+<div class="card">
+
+<img src="poster.png">
+
+<h3>Luxury Poster</h3>
+
+<h4>Rs.1200</h4>
+
+<button onclick="order('Luxury Poster',1200)">
+
+Order Now
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="gaming.png">
+
+<h3>Gaming Thumbnail</h3>
+
+<h4>Rs.1900</h4>
+
+<button onclick="order('Gaming Thumbnail',1900)">
+
+Order Now
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="logo.png">
+
+<h3>Logo Design</h3>
+
+<h4>Rs.1500</h4>
+
+<button onclick="order('Logo Design',1500)">
+
+Order Now
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="aiwork.png">
+
+<h3>AI Artwork</h3>
+
+<h4>Rs.1800</h4>
+
+<button onclick="order('AI Artwork',1800)">
+
+Order Now
+
+</button>
+
+</div>
+
+
+<div class="card">
+
+<img src="post.png">
+
+<h3>Social Media Post</h3>
+
+<h4>Rs.700</h4>
+
+<button onclick="order('Social Media Post',700)">
+
+Order Now
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ================= PRICING ================= -->
+
+<section id="pricing" class="pricing">
+
+<h2>Our Pricing</h2>
+
+<div class="price-container">
+
+<div class="price-card">
+<h3>Logo Design</h3>
+<h1>Rs.1800</h1>
+<p>Professional Brand Logo</p>
+
+<button onclick="order('Logo Design',1800)">
+Order Now
+</button>
+
+</div>
+
+<div class="price-card featured">
+
+<span>POPULAR</span>
+
+<h3>Poster Design</h3>
+
+<h1>Rs.2000</h1>
+
+<p>Luxury Poster Design</p>
+
+<button onclick="order('Poster Design',2000)">
+Order Now
+</button>
+
+</div>
+
+<div class="price-card">
+
+<h3>AI Art</h3>
+
+<h1>Rs.1800</h1>
+
+<p>Premium AI Artwork</p>
+
+<button onclick="order('AI Artwork',1800)">
+Order Now
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="about">
+
+<div class="about-image">
+
+<img src="images/about.png" alt="About">
+
+</div>
+
+<div class="about-text">
+
+<h2>Why Choose HM Digital Arts?</h2>
+
+<p>
+
+We create premium quality digital arts including posters, logos,
+thumbnails, AI artwork, social media designs and business branding.
+
+</p>
+
+<div class="features">
+
+<div>✔ Premium Quality</div>
+
+<div>✔ Fast Delivery</div>
+
+<div>✔ Unlimited Revisions</div>
+
+<div>✔ Affordable Prices</div>
+
+<div>✔ Professional Designers</div>
+
+<div>✔ WhatsApp Support</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+
+<section class="testimonials">
+
+<h2>Customer Reviews</h2>
+
+<div class="review-container">
+
+<div class="review">
+
+⭐⭐⭐⭐⭐
+
+<p>
+
+Amazing work! Highly recommended.
+
+</p>
+
+<h4>- Ali</h4>
+
+</div>
+
+<div class="review">
+
+⭐⭐⭐⭐⭐
+
+<p>
+
+Very professional and fast delivery.
+
+</p>
+
+<h4>- Ahmed</h4>
+
+</div>
+
+<div class="review">
+
+⭐⭐⭐⭐⭐
+
+<p>
+
+Best digital artist I've worked with.
+
+</p>
+
+<h4>- Hamza</h4>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FAQ ================= -->
+
+<section class="faq">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-box">
+
+<h3>How do I order?</h3>
+
+<p>Click "Order Now" and WhatsApp will open automatically.</p>
+
+</div>
+
+<div class="faq-box">
+
+<h3>Delivery Time?</h3>
+
+<p>Usually within 24 hours.</p>
+
+</div>
+
+<div class="faq-box">
+
+<h3>Payment Methods?</h3>
+
+<p>JazzCash, EasyPaisa & Bank Transfer.</p>
+
+</div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="contact">
+
+<h2>Contact Us</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Email">
+
+<textarea placeholder="Message"></textarea>
+
+<button type="submit">
+
+Send Message
+
+</button>
+
+</form>
+
+</section>
+
+<!-- Floating WhatsApp -->
+
+<a
+
+class="floating-whatsapp"
+
+href="https://wa.me/03341115307"
+
+target="_blank">
+
+💬
+
+</a>
+
+<!-- Footer -->
+
+<footer>
+
+<h2>HM Digital Arts</h2>
+
+<p>
+
+Creative Digital Design Solutions
+
+</p>
+
+<div class="social">
+
+<a href="#"><i class="fab fa-facebook"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-youtube"></i></a>
+
+</div>
+
+<p>
+
+© 2026 HM Digital Arts | All Rights Reserved
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
